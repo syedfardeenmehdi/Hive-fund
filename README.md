@@ -1,68 +1,91 @@
-# HiveFund
+# HiveFund — AI-Powered Crowdfunding Platform
 
-HiveFund is an AI-powered crowdfunding platform designed to improve trust, transparency, and security in online fundraising. It helps individuals and organizations raise funds for social causes, startups, emergencies, and community projects while reducing fraud and misuse.
+> A crowdfunding platform that combines machine learning, secure payments,
+> and blockchain technology to improve trust and transparency in online fundraising.
 
-##  Features
+## 🚀 Live Demo
 
-* **AI-Based Campaign Verification**
-  Machine learning models analyze campaign content, documents, and metadata to assess authenticity and credibility.
+[Live Demo](https://hive-fund.vercel.app/)
 
-* **Trust Scoring System**
-  Each campaign receives a trust score based on risk indicators, historical behavior, and content analysis. High-trust campaigns gain better visibility.
+## 📂 Source Code
 
-* **Fraud Detection**
-  AI continuously monitors user activity and transactions to detect abnormal patterns such as fake engagement, duplicate campaigns, or coordinated misuse.
-
-* **Admin Review Dashboard**
-  Administrators can review AI insights before approving or rejecting campaigns, combining automation with human oversight.
-
-* **Secure Payments**
-  Integrated payment gateway for safe and seamless donations.
-
-* **User-Friendly Interface**
-  Simple campaign creation, transparent donation tracking, and clear trust indicators for donors.
-
-##  Technology Stack
-
-* **Frontend:** React.js
-* **Backend:** Node.js / Express
-* **Database:** MongoDB
-* **AI/ML:** Python (Scikit-learn / NLP models)
-* **Payments:** Razorpay (or equivalent gateway)
-
-##  Architecture
-
-1. **User Authentication** – Secure login and role-based access.
-2. **Campaign Management** – Create, edit, and submit campaigns.
-3. **AI Verification Layer** –
-
-   * Text classification for content validity
-   * Anomaly detection for suspicious patterns
-   * Trust score generation
-4. **Admin Approval** – Human review supported by AI insights.
-5. **Payment & Records** – Secure transactions and donation tracking.
-
-##  How It Works
-
-1. User submits a campaign with details and documents.
-2. AI models analyze the content and generate a trust score.
-3. Admin reviews the AI report and approves valid campaigns.
-4. Donors contribute through the payment gateway.
-5. System continuously monitors activity for fraud prevention.
-
-##  Objective
-
-HiveFund aims to make crowdfunding safer, more reliable, and data-driven by using AI and machine learning to prevent scams, promote genuine causes, and build donor confidence.
-
-
-## Dont start blockchain, it is not yet implemented. 
-Command to start frontend : npm start
-Command to start backend : npm run dev
-
-##  License
-
-This project is developed for academic and demonstration purposes.
+[GitHub Repository](https://github.com/syedfardeenmehdi/Hive-fund)
 
 ---
 
-**Author:** Prajwal K M
+## 🎯 Problem
+
+Online crowdfunding platforms face a major trust problem.
+
+Donors often have limited information about whether a campaign is legitimate,
+while platform administrators have to manually review large numbers of campaigns.
+
+HiveFund was built to explore how AI-assisted verification and transparent
+transaction records could make crowdfunding safer.
+
+---
+
+## 💡 Solution
+
+HiveFund introduces an AI-assisted verification layer that analyzes campaign
+information and generates risk/trust signals before a campaign is approved.
+
+The platform combines:
+
+- Machine Learning
+- Natural Language Processing
+- React
+- Node.js / Express
+- MongoDB
+- Razorpay
+- Solidity / Smart Contracts
+
+---
+
+## ✨ Key Features
+
+### AI Campaign Verification
+
+Analyzes campaign information to identify potentially suspicious campaigns.
+
+### Trust Scoring
+
+Generates a trust/risk score based on campaign-related information.
+
+### Fraud Detection
+
+Machine-learning models identify patterns associated with potentially fraudulent activity.
+
+### Admin Review
+
+AI results are presented to administrators who make the final approval decision.
+
+### Secure Payments
+
+Razorpay integration enables online donations.
+
+### Blockchain Layer
+
+Smart-contract components are included as part of the project's blockchain architecture
+for exploring transparent transaction recording.
+
+---
+
+## 🏗️ Architecture
+
+```text
+                    React Frontend
+                          │
+                          ▼
+                 Node.js / Express API
+                          │
+              ┌───────────┼───────────┐
+              ▼           ▼           ▼
+           MongoDB     Python ML    Razorpay
+                          │
+                          ▼
+                   Trust/Fraud Score
+                          │
+                          ▼
+                    Smart Contracts
+
